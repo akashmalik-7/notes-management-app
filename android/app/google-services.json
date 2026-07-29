@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1012958955324",
+    "project_id": "notes-management-app-eec6a",
+    "storage_bucket": "notes-management-app-eec6a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1012958955324:android:2a3a0ae415d0213a814039",
+        "android_client_info": {
+          "package_name": "com.example.notes_management_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDxyzrrgDM6h5i9Zo6rsBeC4503S6Hxl0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
